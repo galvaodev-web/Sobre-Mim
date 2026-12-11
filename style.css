@@ -1,4 +1,4 @@
-﻿/* Cores e estilos gerais */
+/* Cores e estilos gerais */
 :root {
     --texto: #302322;
     --secundario: #71645e;
@@ -352,3 +352,4 @@ h3 {
         scroll-behavior: auto;
     }
 }
+
